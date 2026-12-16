@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+title: "FinalKey: paired Malayalam-English official-key evaluation kit"
+message: "If you use this kit, cite FinalKey and retain Kerala Public Service Commission source attribution."
+type: software
+authors:
+  - family-names: V K
+    given-names: Kiran
+license: MIT
+repository-code: https://github.com/kvk-code/finalkey

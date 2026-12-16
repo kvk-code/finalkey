@@ -1,0 +1,65 @@
+{
+  "richardyoung/qwen2.5-3b-instruct-abliterated:latest": {
+    "languages": {
+      "ml": {
+        "n": 223,
+        "correct": 76,
+        "accuracy": 34.1,
+        "wilson95": [
+          28.2,
+          40.5
+        ],
+        "missing": 0
+      },
+      "en": {
+        "n": 223,
+        "correct": 116,
+        "accuracy": 52.0,
+        "wilson95": [
+          45.5,
+          58.5
+        ],
+        "missing": 0
+      }
+    },
+    "paired": {
+      "both_wrong_different": 32,
+      "ml_right_en_wrong": 19,
+      "same": 108,
+      "ml_wrong_en_right": 59,
+      "incomplete": 5,
+      "disagreements": 110
+    }
+  },
+  "qwen3.8-max": {
+    "languages": {
+      "ml": {
+        "n": 223,
+        "correct": 193,
+        "accuracy": 86.5,
+        "wilson95": [
+          81.4,
+          90.4
+        ],
+        "missing": 0
+      },
+      "en": {
+        "n": 223,
+        "correct": 197,
+        "accuracy": 88.3,
+        "wilson95": [
+          83.5,
+          91.9
+        ],
+        "missing": 0
+      }
+    },
+    "paired": {
+      "same": 193,
+      "ml_wrong_en_right": 16,
+      "ml_right_en_wrong": 12,
+      "both_wrong_different": 2,
+      "disagreements": 30
+    }
+  }
+}
