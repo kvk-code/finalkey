@@ -50,7 +50,7 @@ For an OpenAI-compatible endpoint, pass its `/v1` base URL and set `OPENAI_API_K
 
 ## Adding future Kerala PSC papers
 
-Use the schema in `data/kpsc-paired-sample.json`: identical IDs in `ml` and `en`, official `key`, `module`, and full question/options text. Add only accurately verified final-key items, preserve paper/question provenance, and keep fresh holdouts unpublished where possible.
+Use the schema in `data/kpsc-paired-sample.json`: identical IDs in `ml` and `en`, official `key`, `module`, and full question/options text. Add only accurately verified final-key items, preserve paper/question provenance, and keep fresh holdouts unpublished where possible. See [CUSTOM_RUNS.md](CUSTOM_RUNS.md) for the complete custom-paper workflow and comparability rules.
 
 Broader Malayalam tasks—free-form answers, explanations, stories, dialogue, and speech—need separately published rubrics and human review. They are deliberately outside this starter kit.
 
