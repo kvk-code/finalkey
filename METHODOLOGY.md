@@ -14,6 +14,10 @@ FinalKey currently answers one narrow question:
 - Source paper/question IDs and curated-translation status retained.
 - 95% Wilson confidence intervals for accuracy.
 
+## Model provenance
+
+`richardyoung/qwen2.5-3b-instruct-abliterated:latest` is the exact identifier of a **pre-existing Ollama community build of Qwen2.5 3B Instruct** on the evaluation VPS. Ollama reports architecture `qwen2`, 3.1B parameters and Q4_K_M quantisation. It was already installed for private local tagging work and was reused for this baseline; no new model hosting or download was created for FinalKey. The full namespace is retained in raw results for reproducibility.
+
 ## Current limits
 
 - **Objective questions only.** This is not a complete Malayalam audit.
