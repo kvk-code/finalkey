@@ -58,6 +58,15 @@ Broader Malayalam tasks—free-form answers, explanations, stories, dialogue, an
 
 The intended users are Malayalam-speaking students and teachers, Indic AI developers, and small organisations deciding whether a local model is dependable. The kit provides evidence they can inspect and rerun rather than relying on vendor claims or English-only accuracy.
 
+## Maintainer
+
+FinalKey is maintained by **Kiran V K** ([@kvk-code](https://github.com/kvk-code)), Assistant Professor of Computer Science & Engineering at NSS College of Engineering, Palakkad, Kerala.
+
+- [IEEE Computer Society, Computing's Top 30 Early Career Professionals (2024)](https://www.computer.org/publications/tech-news/insider-membership-news/top-30-kiran)
+- [Featured in OpenAI Academy, "Professors Teaching with OpenAI" (2025)](https://academy.openai.com/public/videos/kiran-v-k-cst-308-comprehensive-coursework-for-iii-year-computer-science-and-engineering-students-2025-08-20): CST 308 coursework built around a custom GPT, the [KTU Compre Exam Quizzer](https://chatgpt.com/g/g-uSfcaQgJR-ktu-compre-exam-quizzer-for-cse-v2), used by over 1,000 students
+- [Merged upstream contributions to openclaw/openclaw](https://github.com/openclaw/openclaw/pulls?q=is%3Apr+author%3Akiranvk-2011+is%3Amerged) (as @kiranvk-2011): agent sessions, model fallback and rate-limit handling
+- [LinkedIn](https://in.linkedin.com/in/kiranvk-kvk)
+
 ## Provenance and licence
 
 Questions originate from **Kerala Public Service Commission** papers and retain source identifiers. English versions are curated translations from **keralapyq.com**, not official KPSC English papers. Read [DATA_PROVENANCE.md](DATA_PROVENANCE.md) for the KPSC reproduction notice and attribution requirements.
